@@ -29,7 +29,7 @@ CS Student • AI Developer • Full-Stack Developer
 
 ## About Me
 
-I'm a 19 year old Computer Science student from Manipur(India) with a background in biology and a strong interest in artificial intelligence, software development, and emerging technologies. I enjoy building projects, solving problems, and exploring new ideas through code. This GitHub profile is where I share my projects, experiments, and learning journey as I continue to grow as a developer.
+I'm a 20 year old Computer Science student from Manipur(India) with a background in biology and a strong interest in artificial intelligence, software development, and emerging technologies. I enjoy building projects, solving problems, and exploring new ideas through code. This GitHub profile is where I share my projects, experiments, and learning journey as I continue to grow as a developer.
 
 ---
 
