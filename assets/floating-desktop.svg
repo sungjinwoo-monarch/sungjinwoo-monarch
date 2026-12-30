@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Floating desktop objects: terminal, dev note, NextWrite preview, achievement card, experiments folder, and status pill">
+  <defs>
+    <pattern id="fdots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.15" fill="#D2D2D2"/>
+    </pattern>
+    <filter id="cardSh" x="-15%" y="-15%" width="132%" height="145%">
+      <feDropShadow dx="0" dy="9" stdDeviation="11" flood-color="#171717" flood-opacity="0.11"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#171717" flood-opacity="0.05"/>
+    </filter>
+    <clipPath id="boardClip">
+      <rect x="0.5" y="0.5" width="919" height="299" rx="20"/>
+    </clipPath>
+    <clipPath id="termClip">
+      <rect x="28" y="30" width="328" height="196" rx="14"/>
+    </clipPath>
+    <clipPath id="miniProjClip">
+      <rect x="614" y="24" width="276" height="136" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#boardClip)">
+    <!-- Dotted Canvas -->
+    <rect width="920" height="300" fill="#F1F1F1"/>
+    <rect width="920" height="300" fill="url(#fdots)"/>
+
+    <!-- Playful Dashed Connector Paths -->
+    <path d="M356 118 C382 118, 386 100, 410 100" fill="none" stroke="#BDBDB8" stroke-width="1.3" stroke-dasharray="4 4"/>
+    <path d="M568 122 C590 122, 594 94, 614 94" fill="none" stroke="#BDBDB8" stroke-width="1.3" stroke-dasharray="4 4"/>
+
+    <!-- Tiny Corner Caption -->
+    <rect x="24" y="259" width="222" height="20" rx="10" fill="#E8E8E6" fill-opacity="0.72"/>
+    <text x="36" y="272.5" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" fill="#686868">desktop/widgets — arranged casually</text>
+
+    <!-- 1. Floating Dark Terminal Window -->
+    <g filter="url(#cardSh)">
+      <rect x="28" y="30" width="328" height="196" rx="14" fill="#171717" stroke="#2F2F2F" stroke-width="1"/>
+      <g clip-path="url(#termClip)">
+        <rect x="28" y="30" width="328" height="32" fill="#242424"/>
+        <line x1="28" y1="62" x2="356" y2="62" stroke="#303030" stroke-width="1"/>
+        <circle cx="48" cy="46" r="5" fill="#FF5F57"/>
+        <circle cx="65" cy="46" r="5" fill="#FEBC2E"/>
+        <circle cx="82" cy="46" r="5" fill="#28C840"/>
+        <text x="192" y="50" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#9E9E9E">zsh — istab@macbook</text>
+
+        <g font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" font-size="11.5">
+          <text x="44" y="88" fill="#45B97C">➜</text>
+          <text x="60" y="88" fill="#4C8DFF">~</text>
+          <text x="76" y="88" fill="#EAEAEA">whoami</text>
+          <text x="44" y="107" fill="#A8A8A8">istab · cs student from manipur</text>
+
+          <text x="44" y="135" fill="#45B97C">➜</text>
+          <text x="60" y="135" fill="#4C8DFF">~</text>
+          <text x="76" y="135" fill="#EAEAEA">cat focus.txt</text>
+          <text x="44" y="154" fill="#F5B942">ai · full-stack · developer tools</text>
+
+          <text x="44" y="182" fill="#45B97C">➜</text>
+          <text x="60" y="182" fill="#4C8DFF">~</text>
+          <text x="76" y="182" fill="#EAEAEA">mode --current</text>
+          <text x="44" y="201" fill="#28C840">✓ building &amp; learning in public</text>
+          <rect x="267" y="191" width="7" height="13" rx="1" fill="#4C8DFF"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- 2. Playful Tilted Developer Sticky Note -->
+    <g transform="translate(390, 34) rotate(-2.5)" filter="url(#cardSh)">
+      <rect x="0" y="0" width="194" height="128" rx="12" fill="#FFF7D1" stroke="#ECD996" stroke-width="1"/>
+      <rect x="0" y="0" width="194" height="24" rx="12" fill="#F5B942" fill-opacity="0.3"/>
+      <rect x="0" y="16" width="194" height="8" fill="#F5B942" fill-opacity="0.3"/>
+      <circle cx="97" cy="12" r="3.5" fill="#FF5F57"/>
+      <text x="16" y="46" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#8C6214">DEV NOTE #04</text>
+      <text x="16" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" font-weight="600" fill="#3D2E0A">Started with biology.</text>
+      <text x="16" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#5D4B1B">Now building software,</text>
+      <text x="16" y="105" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#5D4B1B">AI tools &amp; curious experiments.</text>
+    </g>
+
+    <!-- 3. Floating Mini Project Preview Card (NextWrite) -->
+    <g filter="url(#cardSh)">
+      <rect x="614" y="24" width="276" height="136" rx="14" fill="#FFFFFF" stroke="#DADADA" stroke-width="1"/>
+      <g clip-path="url(#miniProjClip)">
+        <rect x="614" y="24" width="276" height="28" fill="#F7F7F7"/>
+        <line x1="614" y1="52" x2="890" y2="52" stroke="#EAEAEA" stroke-width="1"/>
+        <circle cx="632" cy="38" r="4.2" fill="#FF5F57"/>
+        <circle cx="646" cy="38" r="4.2" fill="#FEBC2E"/>
+        <circle cx="660" cy="38" r="4.2" fill="#28C840"/>
+        <text x="756" y="41.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" fill="#6E6E6E">preview — NextWrite</text>
+
+        <!-- Mini UI wireframe -->
+        <rect x="630" y="66" width="84" height="58" rx="9" fill="#EEF4FF" stroke="#CFE0FF" stroke-width="1"/>
+        <rect x="640" y="77" width="38" height="6" rx="3" fill="#4C8DFF"/>
+        <rect x="640" y="89" width="64" height="4" rx="2" fill="#A9C7FF"/>
+        <rect x="640" y="97" width="52" height="4" rx="2" fill="#C4DAFF"/>
+        <rect x="640" y="108" width="28" height="8" rx="4" fill="#007AFF"/>
+
+        <text x="728" y="83" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#171717">NextWrite</text>
+        <text x="728" y="100" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" fill="#5A5A5A">AI Chrome writing assistant</text>
+        <rect x="728" y="110" width="46" height="19" rx="9.5" fill="#45B97C" fill-opacity="0.16"/>
+        <text x="751" y="122.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#25804E">OSS</text>
+        <rect x="780" y="110" width="40" height="19" rx="9.5" fill="#F2F2F2"/>
+        <text x="800" y="122.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#555555">JS</text>
+        <rect x="826" y="110" width="42" height="19" rx="9.5" fill="#4C8DFF" fill-opacity="0.14"/>
+        <text x="847" y="122.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#2763CC">AI</text>
+      </g>
+    </g>
+
+    <!-- 4. Tiny Achievement Card -->
+    <g transform="translate(378, 186) rotate(1.5)" filter="url(#cardSh)">
+      <rect x="0" y="0" width="232" height="62" rx="14" fill="#FFFFFF" stroke="#DADADA" stroke-width="1"/>
+      <rect x="12" y="12" width="38" height="38" rx="10" fill="#FFF4D6" stroke="#F5D98A" stroke-width="1"/>
+      <circle cx="31" cy="28" r="9" fill="#F5B942"/>
+      <text x="31" y="32" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">3</text>
+      <text x="62" y="29" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="12.5" font-weight="700" fill="#171717">TechSprint Manipur 1.0</text>
+      <text x="62" y="46" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11" fill="#6A6A6A">Third Place · AI Hackathon</text>
+    </g>
+
+    <!-- 5. Playful Green Folder Badge -->
+    <g transform="translate(632, 180) rotate(-3)" filter="url(#cardSh)">
+      <path d="M4 10a4 4 0 0 1 4-4h18l5 6h34a4 4 0 0 1 4 4v26a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#37A36A"/>
+      <path d="M4 18h65v24a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z" fill="#45B97C"/>
+      <rect x="12" y="25" width="24" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.5"/>
+      <text x="36.5" y="61" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10" font-weight="600" fill="#404040">experiments/</text>
+    </g>
+
+    <!-- 6. Dark Desktop Status Pill -->
+    <g transform="translate(724, 198)" filter="url(#cardSh)">
+      <rect x="0" y="0" width="166" height="44" rx="22" fill="#242424" stroke="#363636" stroke-width="1"/>
+      <circle cx="22" cy="22" r="4.5" fill="#28C840"/>
+      <text x="36" y="19" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#FFFFFF">IST · UTC+5:30</text>
+      <text x="36" y="33" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="10" fill="#A8A8A8">19 public repositories</text>
+    </g>
+
+    <!-- Small floating keycap bottom -->
+    <g transform="translate(306, 240) rotate(-4)" filter="url(#cardSh)">
+      <rect x="0" y="2" width="52" height="28" rx="7" fill="#D5D5D0"/>
+      <rect x="0" y="0" width="52" height="26" rx="7" fill="#FFFFFF" stroke="#DADADA" stroke-width="1"/>
+      <text x="26" y="16.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#4A4A4A">ctrl+k</text>
+    </g>
+
+    <!-- Tiny sparkles -->
+    <path d="M598 164l2 5.2 5.2 2-5.2 2-2 5.2-2-5.2-5.2-2 5.2-2Z" fill="#8B7CF6" fill-opacity="0.6"/>
+    <path d="M368 42l1.6 4.2 4.2 1.6-4.2 1.6-1.6 4.2-1.6-4.2-4.2-1.6 4.2-1.6Z" fill="#4C8DFF" fill-opacity="0.6"/>
+
+    <!-- Frame Border -->
+    <rect x="0.5" y="0.5" width="919" height="299" rx="20" fill="none" stroke="#D4D4D0" stroke-width="1.2"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 26" width="920" height="26" aria-hidden="true">
+  <defs>
+    <linearGradient id="shelfGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F7F7"/>
+      <stop offset="100%" stop-color="#E8E8E6"/>
+    </linearGradient>
+  </defs>
+  <rect x="240" y="3" width="440" height="18" rx="9" fill="url(#shelfGrad)" stroke="#D4D4D0" stroke-width="1"/>
+  <line x1="258" y1="6" x2="662" y2="6" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1"/>
+</svg>
