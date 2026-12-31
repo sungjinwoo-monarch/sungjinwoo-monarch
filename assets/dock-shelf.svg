@@ -1,10 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 26" width="920" height="26" aria-hidden="true">
+  <style><![CDATA[
+    @keyframes glassSweep {
+      0%, 40% { transform: translateX(-260px); opacity: 0; }
+      55% { opacity: 0.55; }
+      85% { transform: translateX(460px); opacity: 0; }
+      100% { transform: translateX(460px); opacity: 0; }
+    }
+    @keyframes shelfBreath {
+      0%, 100% { opacity: 0.94; }
+      50% { opacity: 1; }
+    }
+    .shelf { animation: shelfBreath 7.2s ease-in-out infinite; }
+    .glint { animation: glassSweep 7.6s cubic-bezier(0.45,0,0.55,1) infinite -1.5s;  opacity: 0; }
+    @media (prefers-reduced-motion: reduce) { .shelf, .glint { animation: none !important;  opacity: 0; } }
+  ]]></style>
   <defs>
     <linearGradient id="shelfGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#F7F7F7"/>
-      <stop offset="100%" stop-color="#E8E8E6"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#E5E5E3" stop-opacity="0.88"/>
     </linearGradient>
+    <linearGradient id="glintGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="shelfClip">
+      <rect x="240" y="3" width="440" height="18" rx="9"/>
+    </clipPath>
   </defs>
-  <rect x="240" y="3" width="440" height="18" rx="9" fill="url(#shelfGrad)" stroke="#D4D4D0" stroke-width="1"/>
-  <line x1="258" y1="6" x2="662" y2="6" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1"/>
+  <g class="shelf">
+    <rect x="240" y="3" width="440" height="18" rx="9" fill="url(#shelfGrad)" stroke="#D4D4D0" stroke-width="1"/>
+    <g clip-path="url(#shelfClip)">
+      <rect class="glint" x="240" y="3" width="120" height="18" fill="url(#glintGrad)" opacity="0"/>
+    </g>
+    <line x1="258" y1="5.5" x2="662" y2="5.5" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1"/>
+  </g>
 </svg>
