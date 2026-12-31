@@ -131,77 +131,37 @@
       <h4><img src="./assets/folder-blue.svg" width="20" align="absmiddle" alt="" /> &nbsp;AI &amp; Machine Learning</h4>
       <ul>
         <li>
-          <a href="https://github.com/sungjinwoo-monarch/NextWrite"><b>NextWrite</b></a> — Open-source AI-powered Chrome writing assistant to fix grammar, rewrite text, and improve writing with your own API key.<br />
+          <a href="https://github.com/sungjinwoo-monarch/NextWrite"><b>NextWrite</b></a> — Open-source AI-powered Chrome writing assistant for grammar correction, rewriting and tone adjustment using your own OpenRouter API key.<br />
           <sub><code>JavaScript</code> <code>Chrome</code> <code>AI</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch?tab=repositories"><b>NextPaper</b></a> — AI research &amp; paper exploration project.<br />
-          <sub><code>AI</code> <code>Research</code> <code>Repos</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch?tab=repositories"><b>NextMCP</b></a> — Model Context Protocol tooling exploration.<br />
-          <sub><code>AI</code> <code>MCP</code> <code>Repos</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch?tab=repositories"><b>NextHuman</b></a> — Human-centric AI workflow experiment.<br />
-          <sub><code>AI</code> <code>Agents</code> <code>Repos</code></sub>
         </li>
       </ul>
       <hr />
       <h4><img src="./assets/folder-amber.svg" width="20" align="absmiddle" alt="" /> &nbsp;Web Applications</h4>
       <ul>
         <li>
-          <a href="https://github.com/sungjinwoo-monarch/nexthub"><b>nexthub</b></a> — GitHub developer discovery platform with repository insights, contribution tracking, and a Bento Grid interface.<br />
-          <sub><code>TypeScript</code> <code>Analytics</code> <code>Web</code></sub>
+          <a href="https://github.com/sungjinwoo-monarch/nexthub"><b>NextHub</b></a> — GitHub developer discovery platform featuring profile analytics, repository insights and contribution tracking.<br />
+          <sub><code>TypeScript</code> <code>Analytics</code> <code>Web</code> · <a href="https://nexthub-app.vercel.app">Live Demo ↗</a></sub>
         </li>
         <li>
-          <a href="https://github.com/sungjinwoo-monarch/MTU-Student-Hub"><b>MTU-Student-Hub</b></a> — Unofficial academic resource hub for Manipur Technical University with semester-wise notes, practicals, and PYQs.<br />
-          <sub><code>TypeScript</code> <code>Web App</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch?tab=repositories"><b>Puya Loishang</b></a> — Heritage &amp; web platform project.<br />
-          <sub><code>Web</code> <code>UI</code> <code>Repos</code></sub>
+          <a href="https://github.com/sungjinwoo-monarch/MTU-Student-Hub"><b>MTU Student Hub</b></a> — Student-built academic resource hub for Manipur Technical University, organizing semester-wise notes, assignments, practicals and previous-year questions.<br />
+          <sub><code>TypeScript</code> <code>React</code> <code>Education</code> · <a href="https://mtu-student-hub.vercel.app">Live Demo ↗</a></sub>
         </li>
       </ul>
       <hr />
       <h4><img src="./assets/folder-green.svg" width="20" align="absmiddle" alt="" /> &nbsp;Developer Tools</h4>
       <ul>
         <li>
-          <a href="https://github.com/sungjinwoo-monarch/git-activity-generator"><b>git-activity-generator</b></a> — Interactive GitHub contribution graph designer inspired by Japanese modernist design with exportable commands.<br />
-          <sub><code>TypeScript</code> <code>DevTool</code></sub>
+          <a href="https://github.com/sungjinwoo-monarch/git-activity-generator"><b>Git Activity Generator</b></a> — Interactive GitHub contribution graph designer for creating custom activity patterns and generating Git commands.<br />
+          <sub><code>TypeScript</code> <code>Git</code> <code>Developer Tools</code></sub>
         </li>
         <li>
-          <a href="https://github.com/sungjinwoo-monarch/claude-code-guide"><b>claude-code-guide</b></a> — Editorial documentation site for Claude Code with mobile-responsive terminal commands and local Ollama LLM guide.<br />
-          <sub><code>HTML</code> <code>Docs</code> <code>LLMs</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch?tab=repositories"><b>CodeTwins</b></a> — Code tooling &amp; developer workflow project.<br />
-          <sub><code>DevTools</code> <code>Repos</code></sub>
-        </li>
-      </ul>
-      <hr />
-      <h4><img src="./assets/folder-purple.svg" width="20" align="absmiddle" alt="" /> &nbsp;Open Source Experiments</h4>
-      <ul>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch/claude-fable-v5-protocol"><b>claude-fable-v5-protocol</b></a> — Prompting patterns, autonomous scaffolding, and behavioral optimization guide.<br />
-          <sub><code>HTML</code> <code>AI</code> <code>Guide</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch/vibe-stack"><b>vibe-stack</b></a> — Editorial-grade single-file guide to the 2026 SaaS build stack.<br />
-          <sub><code>HTML</code> <code>SaaS</code></sub>
-        </li>
-        <li>
-          <a href="https://github.com/sungjinwoo-monarch/best-friends-day"><b>best-friends-day</b></a> — Experimental, typography-driven Neo-Brutalist interactive web page.<br />
-          <sub><code>HTML</code> <code>Experiment</code></sub>
+          <a href="https://github.com/sungjinwoo-monarch/claude-code-guide"><b>Claude Code Guide</b></a> — Editorial-style documentation website covering Claude Code setup, agentic coding workflows and local Ollama models.<br />
+          <sub><code>HTML</code> <code>Documentation</code> <code>AI</code> · <a href="https://sungjinwoo-monarch.github.io/claude-code-guide">Live Site ↗</a></sub>
         </li>
       </ul>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <sub><i>Entries without a direct public repo URL link to my <a href="https://github.com/sungjinwoo-monarch?tab=repositories">GitHub repositories list</a>.</i></sub>
-</p>
 
 <p align="center">
   <img src="./assets/divider-dots.svg" width="100%" alt="" />
