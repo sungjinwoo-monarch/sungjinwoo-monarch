@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 364" width="390" height="364" role="img" aria-label="iPhone Home Screen Widgets: Terminal, Dev Note, NextWrite Preview, and Status">
+  <style><![CDATA[
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.1; } }
+    @keyframes dotHalo { 0%, 100% { transform: scale(0.9); opacity: 0.35; } 50% { transform: scale(1.45); opacity: 0.08; } }
+    .blink { animation: blink 1.15s steps(1, end) infinite; }
+    .halo { animation: dotHalo 2.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: reduce) { .blink, .halo { animation: none !important; } }
+  ]]></style>
+  <defs>
+    <pattern id="mwDots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#D2D2D0"/>
+    </pattern>
+    <filter id="mwSh" x="-10%" y="-10%" width="120%" height="128%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#171717" flood-opacity="0.1"/>
+    </filter>
+    <clipPath id="mwClip"><rect x="0.5" y="0.5" width="389" height="363" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#mwClip)">
+    <rect width="390" height="364" fill="#F1F1F0"/>
+    <rect width="390" height="364" fill="url(#mwDots)"/>
+
+    <!-- Widget 1: Medium Dark Terminal Widget -->
+    <g filter="url(#mwSh)">
+      <rect x="16" y="16" width="358" height="140" rx="22" fill="#171717" stroke="#2F2F32" stroke-width="1"/>
+      <circle cx="38" cy="36" r="4.5" fill="#FF5F57"/>
+      <circle cx="53" cy="36" r="4.5" fill="#FEBC2E"/>
+      <circle cx="68" cy="36" r="4.5" fill="#28C840"/>
+      <text x="354" y="40" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" fill="#9A9AA0">zsh · istab</text>
+      <line x1="30" y1="50" x2="360" y2="50" stroke="#2A2A2D" stroke-width="1"/>
+
+      <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="12">
+        <text x="32" y="74" fill="#45B97C">➜</text>
+        <text x="48" y="74" fill="#EAEAEA">whoami</text>
+        <text x="116" y="74" fill="#9E9EA6">cs student · manipur</text>
+
+        <text x="32" y="102" fill="#45B97C">➜</text>
+        <text x="48" y="102" fill="#EAEAEA">focus</text>
+        <text x="108" y="102" fill="#F5B942">ai · full-stack · tools</text>
+
+        <text x="32" y="132" fill="#45B97C">➜</text>
+        <text x="48" y="132" fill="#28C840">building &amp; learning in public</text>
+        <rect class="blink" x="267" y="121" width="7" height="13" rx="1" fill="#4C8DFF"/>
+      </g>
+    </g>
+
+    <!-- Widget 2 Row: Two Square iOS Widgets -->
+    <!-- Left: Notes Widget -->
+    <g filter="url(#mwSh)">
+      <rect x="16" y="170" width="172" height="118" rx="22" fill="#FFF7D1" stroke="#EBD894" stroke-width="1"/>
+      <rect x="16" y="170" width="172" height="26" rx="22" fill="#F5B942" fill-opacity="0.28"/>
+      <rect x="16" y="186" width="172" height="10" fill="#F5B942" fill-opacity="0.28"/>
+      <text x="30" y="187" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#8C6214">NOTE #04</text>
+      <text x="30" y="218" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" font-weight="700" fill="#3D2E0A">Bio → Code → AI</text>
+      <text x="30" y="240" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" fill="#5D4B1B">Learning by building</text>
+      <text x="30" y="258" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12" fill="#5D4B1B">practical projects.</text>
+    </g>
+
+    <!-- Right: NextWrite App Widget -->
+    <g filter="url(#mwSh)">
+      <rect x="202" y="170" width="172" height="118" rx="22" fill="#FFFFFF" stroke="#E0E0DC" stroke-width="1"/>
+      <rect x="216" y="184" width="32" height="32" rx="9" fill="#007AFF"/>
+      <rect x="223" y="193" width="18" height="3" rx="1.5" fill="#FFFFFF"/>
+      <rect x="223" y="199" width="13" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.75"/>
+      <rect x="223" y="205" width="9" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.55"/>
+      <rect x="314" y="188" width="44" height="20" rx="10" fill="#45B97C" fill-opacity="0.18"/>
+      <text x="336" y="201.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#237E4D">OSS</text>
+      <text x="216" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="15.5" font-weight="700" fill="#171717">NextWrite</text>
+      <text x="216" y="257" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.8" fill="#5A5A5A">AI Chrome extension</text>
+      <text x="216" y="274" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#007AFF">JS · BYO API Key</text>
+    </g>
+
+    <!-- Widget 3: Compact iOS Live Activity Pill -->
+    <g filter="url(#mwSh)">
+      <rect x="16" y="302" width="358" height="46" rx="23" fill="#242426" stroke="#38383C" stroke-width="1"/>
+      <circle class="halo" cx="40" cy="325" r="7" fill="#28C840" fill-opacity="0.22"/>
+      <circle cx="40" cy="325" r="4.2" fill="#28C840"/>
+      <text x="56" y="329" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.2" font-weight="600" fill="#FFFFFF">IST · UTC+5:30</text>
+      <text x="354" y="329" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="11.5" fill="#C4C4C8">19 repos · 3rd TechSprint</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="389" height="363" rx="28" fill="none" stroke="#D4D4D0" stroke-width="1.2"/>
+  </g>
+</svg>

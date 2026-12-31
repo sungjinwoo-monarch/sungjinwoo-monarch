@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 54" width="390" height="54" role="img" aria-label="About Me — iOS Profile">
+  <rect x="0.5" y="0.5" width="389" height="53" rx="18" fill="#F8F8F6" stroke="#DCDCD8" stroke-width="1"/>
+  <path d="M24 20l-7 7 7 7" fill="none" stroke="#007AFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="500" fill="#007AFF">Home</text>
+  <text x="195" y="33" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="17" font-weight="700" fill="#171717">About Me</text>
+  <rect x="308" y="15" width="66" height="24" rx="12" fill="#EBF3FF"/>
+  <text x="341" y="30.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#007AFF">Profile</text>
+</svg>

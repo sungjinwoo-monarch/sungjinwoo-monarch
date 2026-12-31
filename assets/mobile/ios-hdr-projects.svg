@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 54" width="390" height="54" role="img" aria-label="Projects">
+  <rect x="0.5" y="0.5" width="389" height="53" rx="18" fill="#F8F8F6" stroke="#DCDCD8" stroke-width="1"/>
+  <rect x="16" y="14" width="26" height="26" rx="8" fill="#F5B942"/>
+  <path d="M22 23a1.5 1.5 0 0 1 1.5-1.5h3l1.5 1.8h6a1.5 1.5 0 0 1 1.5 1.5v6a1.5 1.5 0 0 1-1.5 1.5h-10.5a1.5 1.5 0 0 1-1.5-1.5Z" fill="#FFFFFF"/>
+  <text x="52" y="33" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="18" font-weight="700" fill="#171717">Projects</text>
+  <rect x="292" y="15" width="82" height="24" rx="12" fill="#EAEAE6"/>
+  <text x="333" y="30.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#4A4A4A">4 Groups</text>
+</svg>
