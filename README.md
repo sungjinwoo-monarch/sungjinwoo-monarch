@@ -4,12 +4,14 @@
   <img src="./assets/hero-desktop.svg" width="100%" alt="Mohamad Istab Ahamad — CS Student, AI Developer, Full-Stack Developer — ꯍꯥꯜꯂꯣ • Hello • नमस्कार • مرحبًا • こんにちは • 你好 • 안녕하세요" />
 </div>
 
-<p align="center">
-  <a href="https://github.com/sungjinwoo-monarch"><img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/istab-maibam-127848375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/jinwoo.sys"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:istabahamad@gmail.com"><img src="https://img.shields.io/badge/Email-007AFF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<div align="center">
+  <a href="https://github.com/sungjinwoo-monarch" title="GitHub — @sungjinwoo-monarch"><img src="./assets/dock-github.svg" width="72" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/istab-maibam-127848375" title="LinkedIn — Mohamad Istab Ahamad"><img src="./assets/dock-linkedin.svg" width="72" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/jinwoo.sys" title="Instagram — @jinwoo.sys"><img src="./assets/dock-instagram.svg" width="72" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:istabahamad@gmail.com" title="Email — istabahamad@gmail.com"><img src="./assets/dock-email.svg" width="72" alt="Email" /></a>
+  <br />
+  <img src="./assets/dock-shelf.svg" width="540" alt="" />
+</div>
 
 <!-- DESKTOP NAVIGATION SHORTCUTS -->
 <table align="center" width="100%">
@@ -228,13 +230,13 @@
   <summary><img src="./assets/folder-blue.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>Languages</b> &nbsp;<sub>(7 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=171717" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=171717" alt="C" />
-    <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
+    <img src="./assets/tech/python.svg" width="80" alt="Python" />&nbsp;
+    <img src="./assets/tech/javascript.svg" width="80" alt="JavaScript" />&nbsp;
+    <img src="./assets/tech/typescript.svg" width="80" alt="TypeScript" />&nbsp;
+    <img src="./assets/tech/c.svg" width="80" alt="C" />&nbsp;
+    <img src="./assets/tech/cplusplus.svg" width="80" alt="C++" />&nbsp;
+    <img src="./assets/tech/html5.svg" width="80" alt="HTML5" />&nbsp;
+    <img src="./assets/tech/css3.svg" width="80" alt="CSS3" />
   </p>
 </details>
 
@@ -242,12 +244,12 @@
   <summary><img src="./assets/folder-blue.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>Frontend Development</b> &nbsp;<sub>(6 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-    <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="TailwindCSS" />
-    <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-    <img src="https://img.shields.io/badge/Three.js-171717?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-    <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+    <img src="./assets/tech/react.svg" width="80" alt="React" />&nbsp;
+    <img src="./assets/tech/nextjs.svg" width="80" alt="Next.js" />&nbsp;
+    <img src="./assets/tech/tailwindcss.svg" width="80" alt="TailwindCSS" />&nbsp;
+    <img src="./assets/tech/vite.svg" width="80" alt="Vite" />&nbsp;
+    <img src="./assets/tech/threejs.svg" width="80" alt="Three.js" />&nbsp;
+    <img src="./assets/tech/chartjs.svg" width="80" alt="Chart.js" />
   </p>
 </details>
 
@@ -255,11 +257,11 @@
   <summary><img src="./assets/folder-green.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>Backend &amp; APIs</b> &nbsp;<sub>(5 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Express.js-171717?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-    <img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="REST API" />
+    <img src="./assets/tech/nodejs.svg" width="80" alt="Node.js" />&nbsp;
+    <img src="./assets/tech/expressjs.svg" width="80" alt="Express.js" />&nbsp;
+    <img src="./assets/tech/fastapi.svg" width="80" alt="FastAPI" />&nbsp;
+    <img src="./assets/tech/django.svg" width="80" alt="Django" />&nbsp;
+    <img src="./assets/tech/rest-api.svg" width="80" alt="REST API" />
   </p>
 </details>
 
@@ -267,11 +269,11 @@
   <summary><img src="./assets/folder-amber.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>Databases</b> &nbsp;<sub>(5 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-    <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-    <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=171717" alt="Supabase" />
+    <img src="./assets/tech/mongodb.svg" width="80" alt="MongoDB" />&nbsp;
+    <img src="./assets/tech/postgresql.svg" width="80" alt="PostgreSQL" />&nbsp;
+    <img src="./assets/tech/mysql.svg" width="80" alt="MySQL" />&nbsp;
+    <img src="./assets/tech/firebase.svg" width="80" alt="Firebase" />&nbsp;
+    <img src="./assets/tech/supabase.svg" width="80" alt="Supabase" />
   </p>
 </details>
 
@@ -279,11 +281,11 @@
   <summary><img src="./assets/folder-purple.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>AI / Machine Learning</b> &nbsp;<sub>(5 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-    <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-    <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit Learn" />
+    <img src="./assets/tech/tensorflow.svg" width="80" alt="TensorFlow" />&nbsp;
+    <img src="./assets/tech/pytorch.svg" width="80" alt="PyTorch" />&nbsp;
+    <img src="./assets/tech/numpy.svg" width="80" alt="NumPy" />&nbsp;
+    <img src="./assets/tech/pandas.svg" width="80" alt="Pandas" />&nbsp;
+    <img src="./assets/tech/scikit-learn.svg" width="80" alt="Scikit Learn" />
   </p>
 </details>
 
@@ -291,13 +293,13 @@
   <summary><img src="./assets/folder-blue.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>Cloud &amp; Hosting</b> &nbsp;<sub>(7 items)</sub></summary>
   <br />
   <p>
-    <img src="https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=flat-square&logo=aws&logoColor=FF9900" alt="AWS" />
-    <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-    <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-    <img src="https://img.shields.io/badge/Vercel-171717?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=171717" alt="Netlify" />
-    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=171717" alt="Render" />
-    <img src="https://img.shields.io/badge/Firebase_Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=171717" alt="Firebase Hosting" />
+    <img src="./assets/tech/aws.svg" width="80" alt="AWS" />&nbsp;
+    <img src="./assets/tech/google-cloud.svg" width="80" alt="Google Cloud" />&nbsp;
+    <img src="./assets/tech/cloudflare.svg" width="80" alt="Cloudflare" />&nbsp;
+    <img src="./assets/tech/vercel.svg" width="80" alt="Vercel" />&nbsp;
+    <img src="./assets/tech/netlify.svg" width="80" alt="Netlify" />&nbsp;
+    <img src="./assets/tech/render.svg" width="80" alt="Render" />&nbsp;
+    <img src="./assets/tech/firebase-hosting.svg" width="80" alt="Firebase Hosting" />
   </p>
 </details>
 
@@ -305,12 +307,12 @@
   <summary><img src="./assets/folder-green.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>DevOps &amp; Tools</b> &nbsp;<sub>(6 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://custom-icon-badges.demolab.com/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-    <img src="https://img.shields.io/badge/Notion-171717?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
+    <img src="./assets/tech/git.svg" width="80" alt="Git" />&nbsp;
+    <img src="./assets/tech/github.svg" width="80" alt="GitHub" />&nbsp;
+    <img src="./assets/tech/github-actions.svg" width="80" alt="GitHub Actions" />&nbsp;
+    <img src="./assets/tech/docker.svg" width="80" alt="Docker" />&nbsp;
+    <img src="./assets/tech/playwright.svg" width="80" alt="Playwright" />&nbsp;
+    <img src="./assets/tech/notion.svg" width="80" alt="Notion" />
   </p>
 </details>
 
@@ -318,9 +320,9 @@
   <summary><img src="./assets/folder-amber.svg" width="18" align="absmiddle" alt="" /> &nbsp;<b>Design &amp; Creative</b> &nbsp;<sub>(3 items)</sub></summary>
   <br />
   <p>
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-    <img src="https://custom-icon-badges.demolab.com/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
-    <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer" />
+    <img src="./assets/tech/figma.svg" width="80" alt="Figma" />&nbsp;
+    <img src="./assets/tech/canva.svg" width="80" alt="Canva" />&nbsp;
+    <img src="./assets/tech/framer.svg" width="80" alt="Framer" />
   </p>
 </details>
 

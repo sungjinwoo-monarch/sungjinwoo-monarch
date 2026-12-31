@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 96" width="84" height="96" role="img" aria-label="Next.js">
+  <defs>
+    <linearGradient id="bg-nextjs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E2E30"/>
+      <stop offset="100%" stop-color="#141416"/>
+    </linearGradient>
+    <clipPath id="clip-nextjs">
+      <rect x="15" y="10" width="54" height="54" rx="14"/>
+    </clipPath>
+    <filter id="sh-nextjs" x="-22%" y="-18%" width="144%" height="152%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#141416" flood-opacity="0.24"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#171717" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Subtle Launchpad tile surface (crisp on both GitHub Light & Dark mode) -->
+  <rect x="2" y="2" width="80" height="92" rx="16" fill="#F8F8F6" stroke="#E2E2DE" stroke-width="1"/>
+  <!-- Dimensional macOS squircle icon -->
+  <g filter="url(#sh-nextjs)">
+    <g clip-path="url(#clip-nextjs)">
+      <rect x="15" y="10" width="54" height="54" rx="14" fill="url(#bg-nextjs)"/>
+      <rect x="15" y="10" width="54" height="26" rx="14" fill="#FFFFFF" fill-opacity="0.15"/>
+      <rect x="15.5" y="10.5" width="53" height="53" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <svg x="27" y="22" width="30" height="30" viewBox="0 0 24 24">
+        <g fill="#FFFFFF"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></g>
+      </svg>
+    </g>
+  </g>
+  <!-- Launchpad app label -->
+  <text x="42" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="-0.1" fill="#242424">Next.js</text>
+</svg>

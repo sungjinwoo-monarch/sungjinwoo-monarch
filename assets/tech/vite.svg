@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 96" width="84" height="96" role="img" aria-label="Vite">
+  <defs>
+    <linearGradient id="bg-vite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7E85FF"/>
+      <stop offset="100%" stop-color="#555CE8"/>
+    </linearGradient>
+    <clipPath id="clip-vite">
+      <rect x="15" y="10" width="54" height="54" rx="14"/>
+    </clipPath>
+    <filter id="sh-vite" x="-22%" y="-18%" width="144%" height="152%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#555CE8" flood-opacity="0.24"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#171717" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Subtle Launchpad tile surface (crisp on both GitHub Light & Dark mode) -->
+  <rect x="2" y="2" width="80" height="92" rx="16" fill="#F8F8F6" stroke="#E2E2DE" stroke-width="1"/>
+  <!-- Dimensional macOS squircle icon -->
+  <g filter="url(#sh-vite)">
+    <g clip-path="url(#clip-vite)">
+      <rect x="15" y="10" width="54" height="54" rx="14" fill="url(#bg-vite)"/>
+      <rect x="15" y="10" width="54" height="26" rx="14" fill="#FFFFFF" fill-opacity="0.15"/>
+      <rect x="15.5" y="10.5" width="53" height="53" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <svg x="27" y="22" width="30" height="30" viewBox="0 0 24 24">
+        <g fill="#FFFFFF"><path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/></g>
+      </svg>
+    </g>
+  </g>
+  <!-- Launchpad app label -->
+  <text x="42" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" letter-spacing="-0.1" fill="#242424">Vite</text>
+</svg>

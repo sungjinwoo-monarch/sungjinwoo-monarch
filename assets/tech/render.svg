@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 96" width="84" height="96" role="img" aria-label="Render">
+  <defs>
+    <linearGradient id="bg-render" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#69EDC7"/>
+      <stop offset="100%" stop-color="#32CFA3"/>
+    </linearGradient>
+    <clipPath id="clip-render">
+      <rect x="15" y="10" width="54" height="54" rx="14"/>
+    </clipPath>
+    <filter id="sh-render" x="-22%" y="-18%" width="144%" height="152%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#32CFA3" flood-opacity="0.18"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#171717" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Subtle Launchpad tile surface (crisp on both GitHub Light & Dark mode) -->
+  <rect x="2" y="2" width="80" height="92" rx="16" fill="#F8F8F6" stroke="#E2E2DE" stroke-width="1"/>
+  <!-- Dimensional macOS squircle icon -->
+  <g filter="url(#sh-render)">
+    <g clip-path="url(#clip-render)">
+      <rect x="15" y="10" width="54" height="54" rx="14" fill="url(#bg-render)"/>
+      <rect x="15" y="10" width="54" height="26" rx="14" fill="#FFFFFF" fill-opacity="0.24"/>
+      <rect x="15.5" y="10.5" width="53" height="53" rx="13.5" fill="none" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+      <svg x="27" y="22" width="30" height="30" viewBox="0 0 24 24">
+        <g fill="#10211B"><path d="M18.263.007c-3.121-.147-5.744 2.109-6.192 5.082-.018.138-.045.272-.067.405-.696 3.703-3.936 6.507-7.827 6.507-1.388 0-2.691-.356-3.825-.979a.2024.2024 0 0 0-.302.178V24H12v-8.999c0-1.656 1.338-3 2.987-3h2.988c3.382 0 6.103-2.817 5.97-6.244-.12-3.084-2.61-5.603-5.682-5.75"/></g>
+      </svg>
+    </g>
+  </g>
+  <!-- Launchpad app label -->
+  <text x="42" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" letter-spacing="-0.1" fill="#242424">Render</text>
+</svg>

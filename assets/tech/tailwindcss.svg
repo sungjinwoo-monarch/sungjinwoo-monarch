@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 96" width="84" height="96" role="img" aria-label="TailwindCSS">
+  <defs>
+    <linearGradient id="bg-tailwindcss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24C9E4"/>
+      <stop offset="100%" stop-color="#06A0BC"/>
+    </linearGradient>
+    <clipPath id="clip-tailwindcss">
+      <rect x="15" y="10" width="54" height="54" rx="14"/>
+    </clipPath>
+    <filter id="sh-tailwindcss" x="-22%" y="-18%" width="144%" height="152%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#06A0BC" flood-opacity="0.24"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#171717" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Subtle Launchpad tile surface (crisp on both GitHub Light & Dark mode) -->
+  <rect x="2" y="2" width="80" height="92" rx="16" fill="#F8F8F6" stroke="#E2E2DE" stroke-width="1"/>
+  <!-- Dimensional macOS squircle icon -->
+  <g filter="url(#sh-tailwindcss)">
+    <g clip-path="url(#clip-tailwindcss)">
+      <rect x="15" y="10" width="54" height="54" rx="14" fill="url(#bg-tailwindcss)"/>
+      <rect x="15" y="10" width="54" height="26" rx="14" fill="#FFFFFF" fill-opacity="0.15"/>
+      <rect x="15.5" y="10.5" width="53" height="53" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <svg x="27" y="22" width="30" height="30" viewBox="0 0 24 24">
+        <g fill="#FFFFFF"><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></g>
+      </svg>
+    </g>
+  </g>
+  <!-- Launchpad app label -->
+  <text x="42" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" letter-spacing="-0.1" fill="#242424">TailwindCSS</text>
+</svg>

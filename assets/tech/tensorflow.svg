@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 96" width="84" height="96" role="img" aria-label="TensorFlow">
+  <defs>
+    <linearGradient id="bg-tensorflow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF8F2E"/>
+      <stop offset="100%" stop-color="#E66000"/>
+    </linearGradient>
+    <clipPath id="clip-tensorflow">
+      <rect x="15" y="10" width="54" height="54" rx="14"/>
+    </clipPath>
+    <filter id="sh-tensorflow" x="-22%" y="-18%" width="144%" height="152%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#E66000" flood-opacity="0.24"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#171717" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <!-- Subtle Launchpad tile surface (crisp on both GitHub Light & Dark mode) -->
+  <rect x="2" y="2" width="80" height="92" rx="16" fill="#F8F8F6" stroke="#E2E2DE" stroke-width="1"/>
+  <!-- Dimensional macOS squircle icon -->
+  <g filter="url(#sh-tensorflow)">
+    <g clip-path="url(#clip-tensorflow)">
+      <rect x="15" y="10" width="54" height="54" rx="14" fill="url(#bg-tensorflow)"/>
+      <rect x="15" y="10" width="54" height="26" rx="14" fill="#FFFFFF" fill-opacity="0.15"/>
+      <rect x="15.5" y="10.5" width="53" height="53" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+      <svg x="27" y="22" width="30" height="30" viewBox="0 0 24 24">
+        <g fill="#FFFFFF"><path d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z"/></g>
+      </svg>
+    </g>
+  </g>
+  <!-- Launchpad app label -->
+  <text x="42" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" letter-spacing="-0.1" fill="#242424">TensorFlow</text>
+</svg>
